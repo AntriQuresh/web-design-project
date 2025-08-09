@@ -1,0 +1,57 @@
+/* Custom CSS for your portfolio */
+
+/* Make sections tall enough to see */
+section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* --- Hero Section Styles --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 100vh; /* Full screen height */
+}
+
+.hero-img {
+    width: 150px;
+    height: 150px;
+    border: 3px solid white;
+}
+
+/* --- General Styles --- */
+h2 {
+    font-weight: 700; /* Bolder headings */
+}
+
+/* --- Card Styles --- */
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s; /* Smooth animation */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Lifts the card on hover */
+}
+
+.btn-primary {
+    background-color: #007bff; /* A nice blue color */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; /* A darker blue on hover */
+}
+/* --- Custom Badge for Enrollment Number --- */
+.enrollment-badge {
+    display: inline-block; /* Allows us to set padding and keeps it centered */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle white border */
+    padding: 0.5rem 1rem; /* Adds space inside the badge */
+    border-radius: 50px; /* Makes it a pill shape */
+    backdrop-filter: blur(5px); /* Adds a cool "glassy" effect */
+    font-size: 0.9rem; /* Slightly smaller font size */
+    letter-spacing: 1px; /* Spreads out the letters a bit */
+}
